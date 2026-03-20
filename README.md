@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-I am a 2nd-semester Computer Science student with a strong passion for technology and software development. Skilled in Python, I have built backend projects, have hands-on experience with Google Cloud Platform (GCP) and am expanding my expertise to AWS.
+I am a 2nd-semester Computer Science student with a strong passion for technology and software development. Skilled in Python, I have built backend projects to have hands on learning with theory,and I am expanding my expertise to Cloud platforms & services in addition with AI.
 
 I am highly motivated and always exploring new technologies, especially AI, learning to leverage it hand-in-hand with traditional development to create more innovative and impactful solutions. My goal is to grow as a versatile developer and contribute to the next generation of intelligent software.
 
